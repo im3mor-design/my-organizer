@@ -1,0 +1,149 @@
+* {
+	margin: 0;
+	padding: 0;
+	font-family: "Changa One", sans-serif;
+}
+
+h1 {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	background-color: #f1bcbc;
+	text-align: center;
+	letter-spacing: 3px;
+	border-radius: 15px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+}
+
+nav {
+	text-align: center;
+	background-color: #eee
+}
+
+.Home-Page {
+	list-style-type: none;
+	margin-right: 20px;
+	padding: 10px 20px;
+	display: inline-block;
+	text-align: center;
+}
+
+a {
+	text-decoration: none;
+	margin-right: 15px;
+
+}
+
+.Welcome {
+	text-align: center;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	letter-spacing: 3px;
+}
+
+footer {
+	text-align: center;
+	margin-top: 20px;
+	background-color: #eee;
+	border-radius: 15px;
+
+}
+
+a:hover {
+	color: white;
+	background-color: blue;
+	border-radius: 10px;
+	padding: 5px 10px;
+}
+
+main {
+	text-align: center;
+	border-top: 3px solid rgba(15, 80, 113, 0.425);
+	border-right: 3px solid rgba(11, 209, 209, 0.338);
+	border-left: 3px solid rgba(48, 95, 142, 0.607);
+	border-bottom: 3px solid rgba(37, 45, 134, 0.53);
+	/* display: inline-block; */
+	background-color: #eee;
+
+}
+
+table {
+	margin: auto;
+	padding: 15px;
+	width: 100%;
+}
+
+th {
+	background-color: rgb(157, 157, 244);
+	padding: 15px;
+	border: 2px solid black;
+}
+
+td {
+	background-color: rgb(22, 159, 197);
+	padding: 10px;
+	border: 2px solid black;
+}
+
+tr:hover {
+	background-color: #eee
+}
+
+label {
+	display: block;
+	margin: 10px;
+}
+
+input {
+	padding: 10px;
+}
+
+button {
+	background-color: rgb(22, 159, 197);
+	cursor: pointer;
+}
+
+textarea {
+	padding: 10px;
+	width: 60%;
+	height: 30%;
+	resize: none;
+}
+
+.Social-Media {
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+.Social-Media-Links {
+	padding: 10px;
+	display: inline-block;
+}
+
+.Contact:hover {
+	color: white;
+	background-color: red;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+
+@media (max-width: 600px) {
+	nav ul {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.Home-Page {
+		margin-right: 0;
+		padding: 10px 0;
+		display: block;
+	}
+
+	table {
+		font-size: 14px;
+
+		textarea {
+			width: 90%;
+		}
+	}
+}
